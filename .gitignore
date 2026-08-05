@@ -1,0 +1,26 @@
+# Compiled Java files
+*.class
+build/
+out/
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Tomcat generated files
+work/
+temp/
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
